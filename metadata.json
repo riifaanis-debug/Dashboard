@@ -1,0 +1,8 @@
+{
+  "name": "لوحة معلومات ريفانس",
+  "description": "A high-end, responsive financial data dashboard for Rifanis Financial Company, featuring real-time search, one-click copying, and AI-powered insights using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
